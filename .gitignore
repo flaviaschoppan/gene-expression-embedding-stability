@@ -1,0 +1,51 @@
+# =========================
+# Internal documentation (private)
+# =========================
+README_FULL.md
+README_FULL*.md
+
+# =========================
+# Personal / notes
+# =========================
+docs/
+notes.md
+
+# =========================
+# Pipeline implementation (private)
+# =========================
+pipeline/
+*_FULL.py
+
+# =========================
+# Raw & private data
+# =========================
+data/raw/
+data/metadata/
+
+# =========================
+# Python cache / bytecode
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# IDE / Editor files
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db/
+outputs/
